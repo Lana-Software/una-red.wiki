@@ -2,9 +2,7 @@
 
 ## Usage
 
-To start these conventions you can either
-- Straight up start applying the conventions on your commit messages (recommended only for small projects)
-- Enforce the usage of the conventions using git hooks and tools like `husky` (recommended for larger projects with lots of people involved)
+To use these conventions you can simply start applying them on your commit messages.
 
 This is how the structure of your commit messages should look like
 
@@ -15,6 +13,9 @@ This is how the structure of your commit messages should look like
 
 [optional footer(s)]
 ```
+
+>[!WARNING]
+>We highly recommend that you enforce the usage of these conventions across your project using [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) and tools like [husky](https://typicode.github.io/husky/), especially for projects with lots of people involved. A small tutorial on how to do it [here](#).
 
 ## Types
 
