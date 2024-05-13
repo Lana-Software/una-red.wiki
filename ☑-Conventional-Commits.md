@@ -59,12 +59,12 @@ This is the final structure we defined for this project using these conventions
 <github keyword> #8 // -> references the related issue
 ```
 
-#### When multiple sentences are required to properly describe the changes
+#### When multiple lines are required to properly describe the changes
 ```
 <type>[scope]: 
 
-    - <sentence 1>
-    - <sentence 2>
+    - <line 1>
+    - <line 2>
     - ...
 
 <github keyword> <issue number> // -> references the related issue
