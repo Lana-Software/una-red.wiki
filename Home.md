@@ -6,13 +6,6 @@ Welcome to the una-red wiki!
 
 ## Wiki Index
 
-<table>
-    <tr>
-        <th>#</th>
-        <th>Title</th>
-    </tr>
-    <tr>
-        <td>1</td>
-        <td><a href="https://github.com/Lana-Software/una-red/wiki/%E2%98%91-Conventional-Commits">☑ Conventional Commits</a></td>
-    </tr>
-</table>
+| Page # | Title                  |
+|:---:   |:---                    |
+| 1      | [☑ Conventional Commits](https://github.com/Lana-Software/una-red/wiki/%E2%98%91-Conventional-Commits) |
