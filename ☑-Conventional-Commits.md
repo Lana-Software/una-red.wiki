@@ -14,7 +14,7 @@ This is how the structure of your commit messages should look like
 [optional footer(s)]
 ```
 
->[!WARNING]
+>[!TIP]
 >We highly recommend that you enforce the usage of these conventions across your project using [Git Hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks) and tools like [husky](https://typicode.github.io/husky/), especially for projects with lots of people involved. A small tutorial on how to do it [here](#).
 
 ## Types
@@ -33,7 +33,7 @@ Less common but still allowed types
 - `perf:`
 - `test`
 
-#### ex. of commit message
+#### Example of commit message with applied conventions
 ```
 fix: solved error when clicking on 'home' button (#9)
 ```
@@ -44,7 +44,7 @@ fix: solved error when clicking on 'home' button (#9)
 
 An optional `scope` may be provided next to `type`, in this context a `scope` refers to the piece of code that is affected by the changes.
 
-#### ex. of commit message with scope included
+#### Example of commit message with scope included
 ```bash
 feat(navbar): add dynamic animations
 ```
@@ -73,6 +73,8 @@ This is the final structure we defined for this project using these conventions
 #### Example
 ```
 feat: tested git hooks with husky and 'conventional commit' conventions
+    
+    - added docs with examples
 
 fixes: #8
 ```
